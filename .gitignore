@@ -1,0 +1,12 @@
+# ARA 3082 — Imaginary Cartographer · Floating Castles
+node_modules/
+*.log
+npm-debug.log*
+.env
+.env.local
+.DS_Store
+.idea/
+.vscode/
+*.swp
+dist/
+coverage/
